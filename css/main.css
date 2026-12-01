@@ -72,43 +72,60 @@ svg {
 body {
 	display: flex;
 	flex-direction: column;
-
 	background-color: lightblue;
 }
 
-header {
-	width: 100%;
-	background-color: #666;
-	font-family: Arial, Helvetica, sans-serif;
-	padding: 0.25rem 0.75rem;
-}
-
 /* Nav links styling */
-nav a {
-	color: white;
-	font-weight: bold;
-	text-decoration: none;
+nav {
+	display: block;
+	width: 100%;
+	min-height: 44px;
+	box-sizing: border-box;
+	background-color: #2d2e31;
+	font-family: Arial, Helvetica, sans-serif;
 }
-
-nav a:hover {
-	color: blue;
+nav li {
+	display: block;
+}
+nav a {
+	color: #e2e8f0;
+  	text-decoration: none;
 }
 
 /* Separating 'home' from other links */
 #home-link {
-	float: left;
+	position: relative;
+	width: fit-content;
+	left: 1em;
+	padding: 0.5em;
 }
-
+#home-link a {
+	font-weight: 700;
+}
+#home-link:hover a {
+	color: #ff0;
+	font-weight: 900;
+}
 #main-nav {
-	float: right;
+	position: absolute;
+	width: fit-content;
+	top: 0;
+	right: 0.5em;
 }
-
-.nav-list {
+#main-nav > ul {
 	display: flex;
-	gap: 1rem;
-	margin: 0;
-	padding: 0;
-	list-style: none;
+}
+#main-nav > ul > li {
+	padding: 0.6em 0.5em;
+}
+#main-nav > ul > li:hover {
+	background: linear-gradient(0deg, #494d4f 0%, #808387 50%, #494d4f 100%);
+}
+#main-nav > ul > li > a {
+	font-weight: 500;
+}
+#main-nav > ul > li:hover > a {
+	font-weight: 700
 }
 
 main {
