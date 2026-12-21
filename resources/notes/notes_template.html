@@ -1,8 +1,10 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <meta name="author" content="Andy Vo">
     <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
     <link rel="stylesheet" href="notes_pages.css">
     <style>
@@ -12,10 +14,16 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="notes_pages.js"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                tags: 'ams'
+            }
+        };
+    </script>
 </head>
 <body>
     <h1>Title</h1>
-    <hr><br>
     <div class="TOC">
         <span id="TOC">Table of Contents</span><br>
         <ol class="TOC">
@@ -40,16 +48,16 @@
         </div>
         <div>
             Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum cum laudantium nulla, error cupiditate voluptates voluptate, beatae repellendus porro in sapiente culpa voluptatem tempore, illum ea maiores consequuntur! Nobis, voluptate! Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio pariatur culpa sapiente, natus qui dolores dolor eius animi expedita nemo aut, dicta sunt nam nihil neque. Earum voluptates repellat mollitia. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis a at aliquam tempora mollitia! Ratione harum animi maxime deleniti inventore saepe? Quod similique aperiam non omnis maxime, quasi voluptatum quia.
-            <div class="engr-insight" style="margin-top: 1em; width: calc(100vw - 300px - 4em);">
-            <b>Engineer's Insight</b>
-            <div class="read-more">[<a href="javascript:void(0)" class="read-more"></a>]</div>
-            <br>
-            <div class="extra-content">This phenomenon can be described using Euler's equation:
-            $$e^{i\pi} + 1 = 0$$</div>
+            <div class=" notice engr-insight" style="margin-top: 1em; width: calc(100vw - 300px - 4em);">
+                <b>Engineer's Insight</b>
+                <div class="read-more">[<a href="javascript:void(0)" class="read-more"></a>]</div>
+                <div class="extra-content">
+                    This phenomenon can be described using Euler's equation:$$e^{i\pi} + 1 = 0$$
+                </div>
+            </div>
         </div>
     </div>
     
-
     <h2>Pharmacology</h2>
     <h3>Thiazide diuretics</h3>
     <i>Generic</i>: hydrochlorothiazide (HCTZ), chlorthalidone, metolazone<br>
@@ -77,11 +85,14 @@
         </tr>
     </table>
     <br>
-    <h2>References</h2>
+    <h2 id="ref">References</h2>
     <ol>
         <li>First Aid for the USMLE Step 1 2020</li>
         <li>First Aid for the Basic Sciences - Organ Systems</li>
         <li>AMBOSS Library</li>
     </ol>
+
+    <div id="custom-tooltip" style="visibility: hidden; position: absolute; background-color: #555; color: white; padding: 5px 10px; border-radius: 5px; z-index: 1000;"></div>
+    <script src="dict_tooltip.js"></script>
 </body>
 </html>
