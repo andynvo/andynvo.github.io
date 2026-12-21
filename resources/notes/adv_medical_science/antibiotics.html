@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antibiotics</title>
+    <meta name="author" content="Andy Vo">
+    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+    <link rel="stylesheet" href="../notes_pages.css">
+    <link rel="stylesheet" href="pharm_styles.css">
+    <style>
+        table#ceps tr:nth-child(3) td:first-child,
+        table#ceps tr:nth-child(4) td:first-child,
+        table#ceps tr:nth-child(5) td:first-child,
+        table#ceps tr:nth-child(6) td:first-child {
+            width: unset;
+            font-variant: normal;
+        }
+        table#ceps tr td:nth-child(3) {
+            width: 30%;
+        }
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="notes_pages.js"></script>
+</head>
+<body>
+    <h1>Antibiotics</h1>
+    <div class="TOC">
+        <span id="TOC">Table of Contents</span><br>
+        <ol class="TOC">
+            <li>Overview of Antibiotics</li>
+            <li>Inhibition of Cell Wall Synthesis
+                <ol>
+                    <li>&beta;&#x2011;lactam Drugs
+                        <ol>
+                            <li><a href="#pcn">Penicillin (PCN)</a></li>
+                            <li><a href="#pcnase-sensitive-pcn">Penicillinase-sensitive PCNs</a></li>
+                            <li><a href="#pcnase-resistant-pcn">Penicillinase-resistant PCNs</a></li>
+                            <li><a href="antipseudomonal-pcn">Antipseudomonal PCNs</a></li>
+                            <li><a href="#cep">Cephalosporins (CEP)</a></li>
+                            <li><a href="#beta-lactamase-inh">&beta;&#x2011;lactamase inhibitors</a></li>
+                            <li><a href="#carbapenems">Carbapenems</a></li>
+                        </ol>
+                    </li>
+                    <li><a href="#glycopeptides">Glycopeptides (Vancomycin)</a></li>
+                </ol>
+            </li>
+            <li>Protein Synthesis Inhibitors
+                <ol>
+                    <li>Ribosomal 30S Inhibitors
+                        <ol>
+                            <li><a href="#aminoglycosides">Aminoglycosides</a></li>
+                            <li><a href="#tetracyclines">Tetracyclines</a></li>
+                            <li><a href="#tigecyline">Tigecycline</a></li>
+                        </ol>
+                    </li>
+                    <li>Ribosomal 50S Inhibitors
+                        <ol>
+                            <li><a href="#amphenicols">Amphenicols</a></li>
+                            <li><a href="#lincosamides">Lincosamides</a></li>
+                            <li><a href="#oxazolidinones">Oxazolidinones</a></li>
+                            <li><a href="#macrolides">Macrolides</a></li>
+                        </ol>
+                    </li>
+                </ol>
+            </li>
+            <li>Disruption of Cell Membrane Integrity
+                <ol>
+                    <li><a href="#polymyxins">Polymyxins</a></li>
+                    <li><a href="#lipopeptides">Lipopeptides</a></li>
+                </ol>
+            </li>
+            <li>DNA Gyrase Inhibition
+                <ol>
+                    <li><a href="#quinolone">Quinolone</a></li>
+                    <li><a href="#fqn">Fluoroquinolones</a></li>
+                </ol>
+            </li>
+            <li>Inhibition of Folic Acid Synthesis and Reduction
+                <ol>
+                    <li><a href="#sulfonamides">Sulfonamides</a></li>
+                    <li><a href="#sulfones">Sulfones</a></li>
+                    <li><a href="#diaminopyrimidines">Diaminopyrimidines</a></li>
+                </ol>
+            </li>
+            <li>Disruption of DNA Integrity
+                <ol>
+                    <li><a href="#nitroimidazoles">Nitroimidazoles</a></li>
+                </ol>
+            </li>
+            <li>Inhibition of Proteins, DNA, and RNA
+                <ol>
+                    <li><a href="#nitrofurans">Nitrofurans</a></li>
+                </ol>
+            </li>
+            <li>Antimycobacterial Drugs
+                <ol>
+                    <li><a href="#antimycobacterial_therapy_regimen">Antimycobacterial therapy regimen</a></li>
+                    <li><a href="#rifamycins">Rifamycins</a></li>
+                    <li><a href="#hydrazides">Hydrazides</a></li>
+                    <li><a href="#nicotinamides">Nicotinamides</a></li>
+                    <li><a href="#ethylenediamine_derivatives">Ethylenediamine derivatives</a></li>
+                </ol>
+            </li>
+        </ol>
+    </div>
+    <h2>Overview of Antibiotics</h2>
+    <div class="figure"><img src="img/antibiotics_moa.png" alt="Antibiotics by mechanism of action">
+        <span class="title">Antibiotics grouped by mechanism of action.</span> (Source: <i>First Aid for USMLE Step 1</i>, 2020ed.)
+    </div>
+    <h2>&beta;&#x2011;lactam Drugs</h2>
+    <h3 id="pcn">Penicillin (PCN)</h3>
+    <i>Generic</i>: PCN G (PEN, IV and IM form), PCN V (PNV, oral form)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>D&#x2011;Ala&#x2011;D&#x2011;Ala structural analog. Bind PCN-binding proteins (PBPs, transpeptidases).<br>
+                Block transpeptidase cross-linking of peptidoglycan in cell wall.<br>
+                Activates autolytic enzymes.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Mostly used for Gram &#x2295;&#xFE00; organisms (<i>S. pneumoniae</i>, <i>S. pyogenes</i>, <i>Actinomyces</i>).<br>
+                Also used for Gram &#x229D; cocci (mainly <i>N. meningitidis</i>) and spirochetes (main <i>T. pallidum</i>).<br>
+                Bactericidal.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td>PCN allergy</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Hypersensitivity reaction, direct Coombs &#x2295;&#xFE00; hemolytic anemia, drug-induced interstitial nephritis</td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>&beta;&#x2011;lacatamase cleaves the &beta;&#x2011;lactam ring. Mutations in PBPs.</td>
+        </tr>
+    </table>
+    <h3 id="pcnase-sensitive-pcn">Penicillinase-sensitive PCNs</h3>
+    <i>Generic</i>: Amoxicillin (AMX), amipicillin (AMP)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Same as PCN. Wider spectrum; PCNase sensitive.<br>
+                Also combined with clavulanic acid (CLA) to protect against destruction by &beta;&#x2011;lactamse.
+            </td>
+            <td>AM<b>O</b> has greater <b>o</b>ral availability than AMX.</td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Extended-spectrum PCN &ndash; <i><b>H</b>. influenzae</i>, <i><b>H</b>. pylori</i>, <b>E</b>. coli, <i><b>L</b>isteria monocytogenes</i>, <i><b>P</b>roteus mirabilis</i>, <i><b>S</b>almonella</i>, <i><b>S</b>higella</i>, enterococci</td>
+            <td>AMO/AMX <b>HHELPSS</b> kill enterococci</td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td colspan="2">PCN allergy</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td colspan="2">Hypersensitivity reaction, rash, pseudomembranous colitis</td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td colspan="2">PCNase (a type of &beta;&#x2011;lactamase) cleaves the &beta;&#x2011;lactam ring.</td>
+        </tr>
+    </table>
+    <h3 id="pcnase-resistant-pcn">Penicillinase-resistant PCNs</h3>
+    <i>Generic</i>: Dicloxacillin, nafcillin, oxacillin<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Same as PCN. Narrow spectrum.<br>
+                PCNase resistant b/&#x2060;c bulky R group blocks access to &beta;&#x2011;lactam ring.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td><i>S. aureus</i> (except MRSA)</td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td>PCN allergy</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Hypersensitivity reaction, drug-induced interstitial nephritis</td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>MRSA has altered PBP binding site.</td>
+        </tr>
+    </table>
+    <h3 id="antipseudomonal-pcn">Antipseudomonal PCN</h3>
+    <i>Generic</i>: Piperacillin (PIP), ticarcillin (TIC)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Same as PCN. Extended spectrum.<br>
+                PCNase sensitive; used with &beta;&#x2011;lactamase inhibitors.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td><i>Pseudomonas</i> spp. and Gram &#x229D; rods.</td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td>PCN allergy</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Hypersensitivity reactions</td>
+        </tr>
+    </table>
+    <h3 id="cep">Cephalosporins (CEP)</h3>
+    <table id="ceps" class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td colspan="2">&beta;&#x2011;lactam drugs that inhibit cell wall synthesis but are less susceptible to PCNase.<br>
+                Bactericidal.
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="5">INDICATION</td>
+            <td><u>1st gen</u> &ndash; cefazolin (CZO), cephalexin (LEX) &ndash; Gram &#x2295;&#xFE00; cocci, <i><b>P</b>roteus mirabilis</i>, <i><b>E</b>. <b>c</b>oli</i>, <i><b>K</b>lebsiella pneumoniae</i>.<br>
+                Cefazolin used prior to surgery to prevent S. aureus wound infection.
+            </td>
+            <td>1st CEP: &#x2295;&#xFE00;&nbsp;<b>PEcK</b></td>
+        </tr>
+        <tr>
+            <td><u>2nd gen</u> &ndash; cefaclor (CEC), cefoxitin (FOX), cefuroxime (CXM), cefotetan (CTT) &ndash; Gram &#x2295;&#xFE00; cocci, <i><b>H</b>. influenzae</i>, <i><b>E</b>nterobacter aerogenes</i>, <i><b>N</b>eisseria</i> spp. <i><b>S</b>erratia marcenscens</i>, <i><b>P</b>roteus mirabilis</i>, <i><b>E</b>. coli</i>, <i><b>K</b>lebsiella pneumoniae</i></td>
+            <td>2nd CEP: &#x2295;&#xFE00; <b>HENS PEcK</b></td>
+        </tr>
+        <tr>
+            <td><u>3rd gen</u> &ndash; ceftriaxone (CRO), cefotaxime (CTX), cefpodoxime (CPD), ceftazidime (CAZ) &ndash; serious Gram &#x229D; infections resistant to other &beta;&#x2011;lactams</td>
+            <td>Can cross blood-brain barrier.<br>
+                CRO: meningitidis, gonorrhea, disseminated Lyme disease<br>
+                CAZ: Pseudomonas
+            </td>
+        </tr>
+        <tr>
+            <td><u>4th gen</u> &ndash; cefepime (FEP) &ndash; Gram &#x229D; organisms with &#x2191; activity against <i>Pseudomonas</i> and Gram &#x2295;&#xFE00; organisms</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><u>5th gen</u> &ndash; ceftaroline (CPT) &ndash; board Gram &#x2295;&#xFE00; and Gram &#x229D; coverage, covers MRSA and <i>Enterococcus faecalis</i>, but does not cover <i>Pseudomonas</i></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td colspan="2"></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td colspan="2">Hypersensitivity reaction, autoimmune hemolytic anemia, disulfuram-like reaction, vitamin K deficiency.<br>
+                Low cross-reaction even in PCN-allergic pts.<br>
+                &#x2191; nephrotoxcity of aminoglycosides.
+            </td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td colspan="2">Inactivated by cephalosporinases (a type of &beta;&#x2011;lactamase).<br>
+                Structural change in PBPs.
+            </td>
+        </tr>
+    </table>
+    <h3 id="beta-lactamase-inh">&beta;&#x2011;lactamase inhibitors</h3>
+    <i>Generic</i>: Clavulanic acid (CLA), avibactam (AVB), sulbactam (SUL), tazobactam (TAZ)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td colspan="2">Potentiates PCNs and CEPs by inhibiting destruction by &beta;&#x2011;lactamase.</td>
+        </tr>
+        <tr>
+            <td>COMBINATIONS</td>
+            <td>
+                <ul>
+                    <li>Amoxicillin-clavulanate (AMC)</li>
+                    <li>Ampicillin-sulbactam (SAM)</li>
+                    <li>Piperacillin-sulbactam (PIS)</li>
+                    <li>Piperacillin-tazobactam (TZP)</li>
+                    <li>Ticarcillin-clavulanate (TCC)</li>
+                </ul>
+            </td>
+            <td style="width: unset;">
+                <ul>
+                    <li>Cefotaxime-sulbactam (CTS)</li>
+                    <li>Cefpodoxime-clavulante (CDC)</li>
+                    <li>Ceftazidime-avibactam (CZA)</li>
+                    <li>Ceftazidime-clavulante (CCV)</li>
+                    <li>Cefepime-clavulanate (CPC)</li>
+                    <li>Cefepime-tazobactam (FPT)</li>
+                    <li>Ceftaroline-avibactam (CPA)</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+    <h3 id="carbapenems">Carbapenems</h3>
+    <i>Generic</i>: <b>D</b>oripenem, <b>I</b>mipenem, <b>M</b>eropenem, <b>E</b>rtapenem (<b>DIME</b> abx are given when there is a 10/10 [life-threatening] infection)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Broad-spectrum &beta;&#x2011;lactam</td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Gram &#x2295;&#xFE00; cocci, Gram &#x229D; rods, and anaerobes. Drug of choice for <i>resistant Gram &#x229D; infections</i>.<br>
+                Wide spectrum and significant side effects limit use to life-threatening infections or after other drugs have failed.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td>MRSA, vancomycin-resistant enterococci (VRE), or cell wall-deficient microbes</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>GI distress, rash, CNS toxicity (seizures) at high plasma level</td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>Inactivated by carbapenemases produced by <i>Klebsiella pneumoniae</i>, <i>E. coli</i>, <i>Enterobacter aerogenes</i>, etc.</td>
+        </tr>
+        <tr>
+            <td>NOTES</td>
+            <td>
+                <ul>
+                    <li>Always administer imipenem with cilastatin (inhibitor of renal dehydropeptidase &#x2160;) to &#x2193; inactivation of drug in renal tubules</li>
+                    <li>Meropenem has &#x2193; risk fo seizures and is stable to dehydropeptidase &#x2160;</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+    <h3 id="monobactams">Monobactams</h3>
+    <i>Generic</i>: Aztreonam<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>&beta;&#x2011;lactam drug, prevents binding to PBP3. Less susceptibility to &beta;&#x2011;lactamase.<br>
+                Synergistic with aminoglycosides.<br>
+                No cross-allergenicity with PCNs.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Gram &#x229D; rods only &ndash; no activity against Gram &#x2295;&#xFE00; rods or anaerobes.<br>
+                For PCN-allergic pts and those with renal insufficiency who cannot tolerate aminoglycosides.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Usually nontoxic, occasional GI upset</td>
+        </tr>
+    </table>
+    <h2>Peptidoglycan Synthesis Inhibitor</h2>
+    <h3 id="glycopeptides">Glycopeptides</h3>
+    <i>Generic</i>: Vancomycin (VAN, oral/IV), bacitracin (topical)<br>
+    <i>Brand Names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Inhibits cell wall peptidoglycan formation by binding D&#x2011;Ala&#x2011;D&#x2011;Ala portion of the cell wall precusor.<br>
+                Bactericidal against most bacteria (bacteriostatic against <i>C. difficile</i>).<br>
+                Not susceptible to &beta;&#x2011;lactamases.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Gram &#x2295;&#xFE00; microbes only &ndash; for serious, multidrug-resistant (MDR) organisms, including MRSA, <i>S. epidermidis</i>, sensistive <i>Enterococcus</i> spp., and <i>C. difficile</i> (oral dose for pseudomembranous colitis)</td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Well tolerated in general but <b>NOT</b> trouble <b>F</b>ree<br>
+                <b>N</b>ephrotoxicity, <b>O</b>totoxicity, <b>T</b>hrombophlebitis, diffuse <b>F</b>lushing (red man syndrome - idiopathic reaction largely preventable by pretreatment with antihistamines), DRESS syndrome.
+            </td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>D&#x2011;Ala&#x2011;D&#x2011;Ala &#x2192; D&#x2011;Ala&#x2011;D&#x2011;Lac in bacterial cell wall</td>
+        </tr>
+    </table>
+    
+    <h2>Protein Synthesis Inhibitors</h2>
+    <div class="figure"><img src="img/ribosome_inh_abx.png" alt="Antibiotics - ribosomal inhibitors">
+        <span class="title">Antibiotics targeting bacterial ribosome</span> (Source: <i>First Aid for USMLE Step 1</i>, 2020ed)
+    </div>
+    <h3>Ribosomal 30S Inhibitors</h3>
+    <h4 id="aminoglycosides">Aminoglycosides</h4>
+    <i>Generic</i>: Gentamicin, Neomycin, Amikacin, Tobramycin, Streptomycin<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Irreversible inhibition of initiation complex by binding to of 30S subunit.<br>
+                Can cause misreading of mRNA. Also blocks translocation.<br>
+                Bactericidal.<br>
+                Requires O<sub>2</sub> for uptake; therefore, ineffective against anaerobes.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Severe Gram &#x229D; rod infections. Synergistic with &beta;&#x2011;lactam abx.<br>
+                Neomycin for bowel surgery.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td>Myasthenia gravis (absolute), pregnancy</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Nephrotoxocity, Neuromuscular blockade, Ototoxicty (esp. w/ loop diuretics), Teratogenicity</td>
+        </tr>
+    </table>
+    <h4 id="tetracyclines">Tetracyclines</h4>
+    <i>Generic</i>: Tetracycline (TCY), doxycycline (DOX), minocycline<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Binds to 30S and prevents attachment of aminoacyl-tRNA. Limited CNS penetration.<br>
+                Bacteriostatic.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>
+                <ul>
+                    <li><i>Borrelia burgdoferi</i> (Lyme dz), <i>Rickettsia</i> spp. (RMSF, typhus)</li>
+                    <li><i>Mycoplasma pneumoniae</i></li>
+                    <li><i>Chlamydia</i></li>
+                    <li>Acne</li>
+                    <li>Community-acquired MRSA (DOX)</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td>Pregnancy</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>GI distress, discoloration of teeth and inhibition of bone growth in children, photosensitivity</td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>&#x2193; uptake or &#x2191; efflux from bacteria by plasmid-encoded transport pumps</td>
+        </tr>
+        <tr>
+            <td>NOTES</td>
+            <td>
+                <ul>
+                    <li>DOX can be used by renal failure pts (fecally eliminated).</li>
+                    <li>Do <u>not</u> take with milk (Ca<sup>2+</sup>), antacids (e.g, Ca<sup>2+</sup>, Mg<sup>2+</sup>), or Fe-containing preparation b/&#x2060;c divalent cations inhibit drugs&apos; absorption in the gut.</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+    <h4 id="tigecycline">Tigecycline</h4>
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Tetracycline derivative. Binds to 30S, inhibiting protein synthesis.<br>
+                Generally bacteriostatic.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Broad spectrum Gram &#x2295;&#xFE00;, Gram &#x229D;, and anaerobes.<br>
+                MDR organisms (MRSA, VRE) or infections requiring deep tissue penetration.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Nausea, vomiting</td>
+        </tr>
+    </table>
+    <h3>Ribosomal 50S Inhibitors</h3>
+    <h4 id="amphenicols">Amphenicols</h4>
+    <i>Generic</i>: Chloramphenicol
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Blocks peptidyltransferase at 50S ribosomal subunit.<br>
+                Bacteriostatic.<br>
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Meningitis (<i>H. influenzae</i>, <i>N. meningitidis</i>, <i>S. pneumoniae</i>) and rickettsial dz (e.g., RMSF)<br>
+                Limited use d/&#x2060;t toxicity, but still used in developing countries b/&#x2060;c low cost.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Anemia (dose dependent), aplastic anemai (dose dependent), gray baby syndrome (in premature infants b/&#x2060;c they lack liver UDP-glucoronyltransferase)</td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>Plasmid-encoded acetyltransferase inactivates the drug</td>
+        </tr>
+    </table>
+    <h4 id="lincosamides">Lincosamides</h4>
+    <i>Generic</i>: Clindamycin
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Block peptide transfer (translocation) at 50S subunit.<br>
+                Bacteriostatic.<br>
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Anaerobic infections (e.g., <i>Bacterioides</i> spp., <i>C. perfringes</i>) in aspiration PNA, lung abscess, and oral infections.<br>
+                Also effective against invasive GAS infection.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Pseudomembranous colitis (<i>C. difficile</i> overgrowth), fever, diarrhea</td>
+        </tr>
+    </table>
+    <h4 id="oxazolidinones">Oxazolidinones</h4>
+    <i>Generic</i>: Linezolid<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Inhibits protein synthesis by binding to the 50S subunit and preventing formation of the initation complex.<br>
+                Bacteriostatic. Only bactericidal against <i>Streptococci</i>
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Gram &#x2295;&#xFE00; species including MRSA and VRE</td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Bone marrow suppression (esp thrombocytopenia), peripheral neuropathy, serotonin syndrome (d/&#x2060;t partial MAO inhibition)</td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>Point mutation of 23S rRNA of 50S subunit</td>
+        </tr>
+    </table>
+    <h4 id="macrolides">Macrolides</h4>
+    <i>Generic</i>: Azithryomycin (AZM), clarithryomycin (CLR), erythromycin (ERY)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Inhibit protein synthesis by blocking translocation (&quot;macroslides&quot;); binds to 23 rRNA of 50S subunit<br>
+                Bacteriostatic.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Atypical PNAs (<i>Mycoplasma</i>, <i>Chlamydia</i>, <i>Legionella</i>), STIs (<i>Chlamydia</i>), Gram &#x2295;&#xFE00; coccid (streptococcal infections in pts allergic to PCN), and <i>B. pertussis</i></td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>MACRO:
+                <ul>
+                    <li><b>G</b>astrointestinal Motility issues</li>
+                    <li><b>A</b>rrhythmia caused by prolonged QT interval</li>
+                    <li>Acute <b>C</b>holestatic hepatitis</li>
+                    <li><b>R</b>ash</li>
+                    <li>E<b>O</b>sinophilia</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>Methylatin of 23S rRNA-binding site preventings binding of drug</td>
+        </tr>
+        <tr>
+            <td>NOTES</td>
+            <td>
+                <ul>
+                    <li>Increases serum concentration of theophylline, oral anticoagulants</li>
+                    <li>CLR and ERY inhibits CYP450</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+    <h2>Membrane Integrity Disruption</h2>
+    <h3 id="polymyxins">Polymyxins</h3>
+    <i>Generic</i>: Colistin (polymyxin E), polymyxin B<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Cation polypeptides that bind to phospholipids on cell membrane of Gram &#x229D; bacteria.<br>
+                Bactericidal.<br>
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Salvage therapy for MDR Gram &#x229D; bacteria (e.g., <i>P. aeruginosa</i>, <i>E. coli</i>, <i>K. pneumoniae</i>)<br>
+                Polymyxin B is a component of a triple abx ointment used for superficial skin infections.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Nephrotoxocity, neurotoxicity (e.g., slurred speech, weakness, paresthesias), respiratory failure</td>
+        </tr>
+    </table>
+    <h3 id="lipopeptides">Lipopeptides</h3>
+    <i>Generic</i>: Daptomycin<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Disrupts cell membrane of Gram &#x2295; cocci by creating membrane channels</td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td><i>S. aureus</i> skin infections (esp. MRSA), bactermia, endocarditis, VRE<br>
+                Not used for PNA
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Myopathy, rhabdomyolysis</td>
+        </tr>
+    </table>
+    <h2>DNA Gyrase Inhibitors</h2>
+    <h3 id="quinolone">Quinolone</h3>
+    <i>Generic</i>: Nalidixic acid<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td><br>
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td></td>
+        </tr>
+    </table>
+    <h3 id="fqn">Fluoroquinolones (FQNs)</h3>
+    <i>Generic</i>: Ciprofloxacin (CIP), enoxacin (ENX), norfloxacin (NOR), ofloxacin (OFX); resp FQNs: gemifloxacin (GEM), levofloxacin (LVX), moxifloxacin (MFX)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Inhibits prokaryotic enzymes topoisomerase &#x2161; (DNA gyrase) and topoisomerase &#x2163;<br>
+                Bactericidal
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Gram &#x229D; rods of urinary and GI tracts (including <i>Pseudomonas</i>), some Gram &#x2295;&#xFE00; organisms, otitis externa</td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td>Pregnancy, nursing mothers, children &lt;&nbsp;18YO (d/&#x2060;t possible cartilage damage)</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>GI upset, superinfections, skin rashes, headache, dizziness.<br>
+                Less commonly, can cause leg cramps and myalgias.<br>
+                Some may prolong QT interval.<br>
+                May cause tendonitis or tendon rupture in &gt;&nbsp;60YO in pts taking prednisone
+            </td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>Chromosome-encoded mutation in DNA gyrase, plasmid-mediated resistance, <mark>efflux pumps</mark></td>
+        </tr>
+        <tr>
+            <td>NOTES</td>
+            <td>CIP inhibits CYP450</td>
+        </tr>
+    </table>
+    <h2>Inhibition of Folic Acid Synthesis and Reduction</h2>
+    <div class="figure"><img src="img/tmp-smx_moa.png" alt="Mechanism of action of sulfonamides and diaminopyrimidines">
+        <span class="title">Sulfonamides and diaminopyrimidines MOA.</span> (Source: <i>First Aid for USMLE Step 1</i>, 2020ed)
+    </div>
+    <h3 id="sulfonamides">Sulfonamides</h3>
+    <i>Generic</i>: Sulfamethoxazole (SMX), sulfisoxazole, sulfadiazine<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Inhibits dihydropteroate synthase, thus inhibiting folate synthesis.<br>
+                Bacteriostatic (bactercidal when combined with trimethoprim).<br>
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Gram &#x2295;&#xFE00;, Gram &#x229D;, <i>Nocardia</i><br>
+                TMP-SMX for uncomplicated UTI.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td>Sulfa allergy</td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Hypersensitivity reactions, hemolysis if G6PD deficient, nephrotoxicity (tubulointerstitial nephritis), photosensitivity, Stevens-Johnson syndrome, kernicterus in infants, displace other drugs from albumin (e.g., warfarin).</td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>Altered enzymes (bacterial dihydropteroate synthase), &#x2193; update, or &#x2191; PABA synthesis</td>
+        </tr>
+    </table>
+    <h3 id="sulfones">Sulfones</h3>
+    <i>Generic</i>: Dapsone<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Same as sulfonamides, but structurally distinct agent</td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Leprosy (lepromatous and tuberculoid), <i>Pneumocystis jirovecii</i> prophylaxis, or treatment when used in combination with TMP</td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Hemolysis of G6PD deficient, methemoglobinemia, agranulocytosis</td>
+        </tr>
+    </table>
+    <h3 id="diaminopyrimidines">Diaminopyrimidines</h3>
+    <i>Generic</i>: Trimethoprim (TMP)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Inhibits bacterial dihydrofolate reductase.<br>
+                Bactericidal.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Used in combination with sulfonamides, causing sequential block of folate synthesis.<br>
+                Combo used for UTIs, <i>Shigella</i>, <i>Salmonella</i>, <i>Pneumocystis jirovecii</i> PNA tx and prophylaxis, toxoplasmosis prophylaxis.
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Hyperkalemia (high doses), megaloblastic anemia, leukopenia, granulocytopenia, which can be avoided with coadministration of leucovorin</td>
+        </tr>
+    </table>
+    <h2>Disruption of DNA Integrity</h2>
+    <h3 id="nitroimidazoles">Nitroimidazoles</h3>
+    <i>Generic</i>: Metronidazole (MTR), tinidazole<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td colspan="2">Forms toxic free radical metabolites in the bacterial cell that damage DNA.<br>
+                Bactericidal, antiprozoal.<br>
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>Treats <i><b>G</b>iardia</i>, <i><b>E</b>ntamoeba</i>, <i><b>T</b>richomonas</i>, <i><b>G</b>ardenella vaginalis</i>, <b>A</b>naerobes (<i>Bacterioides</i>, <i>C. difficile</i>)<br>
+                Can be used in place of AMX in <i>H. <b>p</b>ylori</i> "triple therapy" in case of PCN allergy
+            </td>
+            <td><b>GET GAP</b> on the Metro</td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td colspan="2"></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td colspan="2">Disulfuram-like reaction (severe flushing, tachycardia, hypotension) with alcohol; headache, metallic taste</td>
+        </tr>
+    </table>
+    <h2>Inhibition of Proteins, DNA, and RNA</h2>
+    <h3 id="nitrofurans">Nitrofurans</h3>
+    <i>Generic</i>: Nitrofurantoin<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Impaired metabolism, impaired synthesis of protein, DNA, and RNA<br>
+                Prodrug; reduced by bacterial nitroreductase to reactive metabolites<br>
+                Bactericidal
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td>
+                <ul>
+                    <li>Treatment and prophylaxis of uncomplicated UTIs
+                        <ul>
+                            <li>Gram &#x2295;&#xFE00;: <i>Enterococci</i>, <i>Staphylococcus saprophyticus</i>, group B streptococcus, <i>Staphylococcus aureus</i>, <i>Staphylococcus epidermidis</i></li>
+                            <li>Gram &#x2296;: <i>E. coli</i>, <i>Enterobacter</i> spp., <i>Shigella</i> spp., <i>Salmonella</i> spp., <i>Citrobacter</i> spp, <i>Neisseria</i> spp, <i>Bacteroides</i> spp., <i>Klebsiella</i> spp.</li>
+                            <li>Not effective against <i>Pseudomonas</i> &/ <i>Proteus</i></li>
+                        </ul>
+                    </li>
+                    <li>Asymptomatic bacturiuria or symptomatic UTI in pregnant women</li>
+                    <li>Should not used in (suspected) nephritis</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Nitrofurantoin-induced lung disease (NILD), pulmonary fibrosis, hemolytic anemia (in pts with G6PD deficiency), GI upset, reversible peripheral neuropathy</td>
+        </tr>
+    </table>
+    <h2>Antimycobacterial Drugs</h2>
+    <div class="figure"><img src="img/antimycobacterial_drugs.png" alt="Antimycobacterial drugs">
+        <span class="title">Antimycobacterial drugs.</span> (Source: <i>First Aid for USMLE Step 1</i>, 2020ed)
+    </div>
+    <h3 id="antimycobacterial_therapy_regimen">Antimycobacterial therapy regimen</h3>
+    <table class="two-way" style="width: fit-content; margin: 0.5rem auto 1rem;">
+        <tr class="column-header">
+            <th>Bacterium</th>
+            <th>Prophylaxis</th>
+            <th>Treatment</th>
+        </tr>
+        <tr>
+            <td><i>M. tuberculosis</i></td>
+            <td>Isoniazid</td>
+            <td><b>R</b>ifampin, <b>I</b>soniazid, <b>P</b>yrazinamide, <b>E</b>thambutol (<b>RIPE</b> for treatment)</td>
+        </tr>
+        <tr>
+            <td><i>M. avium-intraceullare</i></td>
+            <td>Azithryomycin, rifabutin</td>
+            <td>AZM/CLR + ethambutol<br>
+                Can add rifabutin or ciprofloxacin
+            </td>
+        </tr>
+        <tr>
+            <td><i>M. leprae</i></td>
+            <td>N/A</td>
+            <td>Long-term tx with dapsone and rifampin for tuberculoid form<br>
+                Add clofazimine for lepromatous form
+            </td>
+        </tr>
+    </table>
+    <h3 id="rifamycins">Rifamycins</h3>
+    <i>Generic</i>: Rifampin, Rifabutin<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Inhibits DNA-dependent RNA polymerase</td>
+            <td rowspan="5"><b>R</b>ifampin&apos;s 4 <b>R</b>&apos;s:
+                <ul>
+                    <li><b>R</b>NA polymerase inhibitor</li>
+                    <li><b>R</b>amps up microsomal CYP450</li>
+                    <li><b>R</b>ed/orange body fluids</li>
+                    <li><b>R</b>apid resistance if used alone</li>
+                </ul>
+                <br>
+                Rifampin ramps up CYP450, but rifabutin does not.
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td><i>M. tuberculosis</i><br>
+                Delay resistance to dapsone when used for leprosy<br>
+                Used for meningococcal prophylaxis and chemoprophylaxis in contacts with children with <i>H. influenzae</i> type b
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Minor hepatotoxicity and drug interactions (&#x2191; CYP450); orange body fluids (nonhazardous side effect)<br>
+                Rifabutin favored over rifampin in pts w/ HIV infection d/&#x2060;t to less CYP40 stimulation
+            </td>
+        </tr>
+        <tr>
+            <td>RESISTANCE</td>
+            <td>Mutations reduce drug binding to RNA polymerase. Monotherapy rapidly leads to resistance.</td>
+        </tr>
+    </table>
+    <h3 id="hydrazides">Hydrazides</h3>
+    <i>Generic</i>: Isoniazid (INH)<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td colspan="2">&#x2193; synthesis of mycolic acids.<br>
+                Prodrug; <mark>bacterial catalse-peroxidase (encoded by KatG)</mark> need to convert INH to active metabolite.<br>
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td colspan="2"><i>M. tuberculosis</i>
+                <ul class="down-arrow">
+                    <li>only agent used as solo prophylaxis against TB</li>
+                    <li>also used at monotherapy for latent TB</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td colspan="2"></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Hepatotoxicity<br>
+                CYP450 inhibition<br>
+                Drug-induced SLE<br>
+                Anion gap metabolic acidosis<br>
+                Vitamin B<sub>6</sub> deficiency (peripheral neuropathy, sideroblastic anemia) &#x21D2; Coadminister pyridoxine (B<sub>6</sub>)<br>
+                Seizures (in high doses, refractory to benzodiazepines)
+            </td>
+            <td><b>INH</b> <b>I</b>njures <b>N</b>eurons and <b>H</b>epatocytes.</td>
+        </tr>
+    </table>
+    <h3 id="Nicotinamides">Nicotinamides</h3>
+    <i>Generic</i>: Pyrazinamide<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>Mechanism uncertain.<br>
+                Prodrug; converted to active form pyrazinoic acid.<br>
+                Works best at acid pH (e.g., in host phagolysosomes).<br>
+                Bactericidal
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td><i>M. tuberculosis</i></td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Hyperurecemia, hepatotoxicity</td>
+        </tr>
+    </table>
+    <h3 id="ethylenediamine_derivatives">Ethylenediamine derivatives</h3>
+    <i>Generic</i>: Ethambutol<br>
+    <i>Brand names</i>:
+    <table class="pharm">
+        <tr>
+            <td>MECHANISM OF ACTION</td>
+            <td>&#x2193;carbohydrate polymerization of mycobacterium cell wall by blocking arabinosyltransferase.<br>
+                Bacteriostatic
+            </td>
+        </tr>
+        <tr>
+            <td>INDICATION</td>
+            <td><i>M. tuberculosis</i></td>
+        </tr>
+        <tr>
+            <td>CONTRAINDICATION</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>ADVERSE EFFECTS</td>
+            <td>Optic neuropathy (red-green color blindness, usually reversible)</td>
+        </tr>
+    </table>
+    
+    <h2 id="ref">References</h2>
+    <ol>
+        <li>First Aid for the USMLE Step 1, 2020ed</li>
+        <li>First Aid for the Basic Sciences - General Principles, 2ed</li>
+        <li>Overview of antibiotic therapy. AMBOSS Library. October 8, 2026. Accessed December 20, 2026. <a href="https://next.amboss.com/us/article/mm0VTg">https://next.amboss.com/us/article/mm0VTg</a></li>
+    </ol>
+
+    <div id="custom-tooltip" style="visibility: hidden; position: absolute; background-color: #555; color: white; padding: 5px 10px; border-radius: 5px; z-index: 1000;"></div>
+    <script src="dict_tooltip.js"></script>
+</body>
+</html>

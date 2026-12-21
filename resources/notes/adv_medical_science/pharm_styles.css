@@ -1,0 +1,9 @@
+body { 
+    background-color: #eacece; 
+}
+div.TOC { 
+    background-color: #fdf6f6;
+}
+table.pharm tr td:nth-child(3) {
+    width: 28%;
+}

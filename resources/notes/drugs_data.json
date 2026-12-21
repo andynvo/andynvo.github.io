@@ -1,0 +1,17 @@
+{
+  "3rd cep": "ceftriaxone, cefotaxime, cefpodoxime, ceftazidine",
+  "5th cep": "ceftaroline",
+  "aminoglycoside": "<i>irreversible</i> inhibition of initiation complex through binding of 30S ribosomal subunit; bactericidal; ineffective against anaerobes (e.g., gentamicin, neomycin, amikacin, tobramycin, streptomycin)",
+  "carbapenem": "&beta;-lactam drugs that inhibit cell wall synthesis, resistant to &beta;-lactamase; bactericidal (e.g, doripenem, imipenem, meropenem, ertapenem)",
+  "cephalosporin": "&beta;-lactam drugs that inhibit cell wall synthesis, less susceptible to PCNase; bactericidal",
+  "daptomycin": "cyclic lipopeptide antibiotic used to treat Gram-positive bacteria",
+  "fluoroquinolone": "prokaryotic DNA gyrase (topoisomerase \u2161) and topoisomerase \u2163 inhibitor (e.g., ciprofloxacin, norfloxacin, etc.)",
+  "linezolid": "oxazolidinone antibiotic used to treat susceptible aerobic Gram-positive bacteria",
+  "macrolide": "50S ribosomal subunit inhibitor; bacteriostatic (e.g., azithromycin, clarithromycin, erythromycin)",
+  "nafcillin": "penicillin derivative antibiotic used for non-MRSA",
+  "polymyxins": "a class of antibiotics that disrupt the cell membrane of Gram-negative organism. Bactericidal.",
+  "rifampin": "rifamycin-class antibiotic that inhibits DNA-dependent RNA polymerase",
+  "tigecycline": "glycylcycline (tetracycline derivative) antibiotic",
+  "tmp-smx": "\u00AE Bactrim; sequential blockade of folate synthesis; SMX upstream, TMP downstream",
+  "vancomycin": "glycopeptide antibiotic used for serious Gram-positive infections (e.g., MRSA, C. diff)"
+}
