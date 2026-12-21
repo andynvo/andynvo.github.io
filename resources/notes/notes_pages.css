@@ -81,45 +81,42 @@ h1, h2, h3, h4, h5, h6, .h7 {
     font-weight: 700;
 }
 h1 {
-    font-size: 2em;
+    font-size: 2rem;
     border-bottom: 3px solid black;
     margin-bottom: 1rem;
 }
 h2 {
-    font-size: 1.75em;
+    font-size: 1.75rem;
     margin-top: 1rem;
     margin-bottom: 0.33rem;
-    padding-bottom: 0.1rem;
     border-top: 2px solid black;
     border-bottom: 2px solid black;
     clear: both;
 }
 h3 {
-    font-size: 1.5em;
-    margin-top: 1em;
+    font-size: 1.5rem;
+    margin-top: 1rem;
     margin-bottom: 0;
 }
-h2 + h3 { margin-top: 0; }
+h2 + h3, h3 + h4, h4 + h5 { margin-top: 0; }
 h4 {
-    font-size: 1.25em;
-    font-style: italic;
-    margin-top: 1em;
+    font-size: 1.25rem;
+    margin-top: 0.5rem;
     margin-bottom: 0;
 }
 h5 {
-    font-size: 1.1em;
-    text-decoration: underline;
-    margin-top: 1.5em;
+    font-size: 1.1rem;
+    margin-top: 1rem;
     margin-bottom: 0;
 }
 h6 {
-    font-size: 1em;
-    margin-top: 1.5em;
+    font-size: 1rem;
+    margin-top: 1.5rem;
     margin-bottom: 0;
 }
 .h7 {
-    font-size: 1em;
-    margin-top: 1.5em;
+    font-size: 1rem;
+    margin-top: 1.5rem;
     margin-bottom: 0;
     font-weight: 600;
 }
@@ -153,7 +150,7 @@ table tr.table-title {
 }
 table tr.table-title td {
     border: 0;
-    background-color: transparent;
+    background-color: transparent !important;
     font-size: 1.1em;
     font-weight: 700;
 }
@@ -166,6 +163,7 @@ table th {
 table td {
     padding: 0 0.5em;
     vertical-align: top;
+    background-color: #ffffff80;
 }
 table td p {
     line-height: 1.5;
@@ -189,20 +187,43 @@ div.article-link {
     font-weight: 600;
     font-style: oblique;
 }
+div.flex-container {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 1rem 0;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    margin: 1rem auto;
+}
+div.flex-nowrap {
+    flex-wrap: nowrap;
+}
+div.flex-container > div {
+    margin: 0;
+}
 
 .figure {   /* div containing img */
     width: fit-content;
     margin: 0 auto 1em auto;
+    padding: 0.5em;
     font-size: 0.9em;
 }
-.figure .title {
-    font-style: italic;
+.figure img {
+    margin: 0 auto;
 }
-.figure .title i {
-    font-style: normal;
-    font-weight: 600;
+.figure .title {
+    font-weight: 700;
 }
 
+table.clear,
+table.clear tr,
+table.clear tr th,
+table.clear tr td {
+    border: 0;
+    background-color: transparent !important;
+    margin: 0
+}
 table.two-way tr.column-header th {
     background-color: #888;
     color: white;
@@ -220,28 +241,92 @@ table.two-way tr:not(.column-header) th {
     padding: 0.25em 0.5em;
     text-align: left;
 }
+table.two-way tr td:first-child {
+    font-weight: 700;
+}
+
+.svg-inline--fa {
+    display: inline-block;
+    font-size: inherit;
+    height: 1em;
+    overflow: visible;
+}
+.svg-inline--fa.fa-w-11 {
+    width: 0.6875em;
+    margin: 0.25em 0;
+}
+.notice {
+    background-color: #f5f5dc;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 0.5em 0em;
+    grid-auto-flow: row;
+    padding: 0.25em 0.5em;
+}
+.engr-insight {
+    background-color: #0ff;
+}
+.notice .notice-title {
+    font-weight: 700;
+}
+.notice div.read-more {
+    text-align: right;
+}
+.notice a.read-more {
+    font-size: 0.9em;
+}
+.notice .extra-content {
+    grid-area: span 1/ span 2;
+    display: none;
+}
+
+.species { font-style: italic; }
+
+.dz {
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-style: normal;
+    text-decoration: none;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.dz-subheading {
+    font-size: 1rem;
+    font-weight: 400;
+    font-style: italic;
+    text-decoration: underline;
+    margin-top: 1rem;
+    margin-bottom: 0;
+}
+.dz + .dz-subheading {
+    margin-top: 0;
+}
+p:has(+ :is(h3.dz,h4.dz,h5.dz,h6.dz,.h7)) { margin-bottom: 1rem; }
 
 table.pharm,
 table.pharm tr,
 table.pharm tr td { border: 0px; }
-
 table.pharm {
-    border-top: 2px solid black !important;
-    border-bottom: 2px solid black !important;
-    max-width: 84vw;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    width: 90vw;
+    margin-top: 0;
 }
 table.pharm td {
     border-top: 2px dotted purple !important;
     padding: 0.25rem 0.5rem;
     padding-right: 3rem;
     text-align: left;
-    font-size: 0.9em;
 }
 table.pharm tr:first-child td {
     border-top: 0 !important;
 }
 table.pharm tr td:first-child {
     width: 25%;
+    font-variant: small-caps;
+}
+table.pharm:has(+ h2) {
+    margin-bottom: 2rem;
 }
 
 .drugs a {
@@ -253,56 +338,25 @@ table.pharm tr td:first-child {
     text-decoration: underline;
 }
 
-.engr-insight {
-    position: relative;
-    background-color: #0ff;
-    margin: 1em auto;
-    padding: 0.25em 0.5em;
-}
-.notice {
-    position: relative;
-    background-color: #f5f5dc;
-    margin: 1em auto;
-    padding: 0.25em 0.5em;
-    max-width: 75%;
-}
-.svg-inline--fa {
-    display: inline-block;
-    font-size: inherit;
-    height: 1em;
-    overflow: visible;
-}
-.svg-inline--fa.fa-w-11 {
-    width: 0.6875em;
-    margin: 0.25em 0;
-}
-div.read-more {
-    position: absolute;
-    top: 0.25em;
-    right: 0.5em;
-}
-a.read-more {
-    font-size: 0.9em;
-}
-.extra-content {
-    display: none;
-}
-.tooltip {
+.tooltip,
+.tooltip-term {
   position: relative;
   display: inline-block;
   border-bottom: 1px dotted blue;
   cursor: pointer;
 }
-.tooltiptext {
+.tooltiptext,
+#custom-tooltip {
   visibility: hidden;
-  width: 300px;
+  width: fit-content;
+  max-width: 300px;
   background-color: black;
   color: #ffffff;
   text-align: center;
   border-radius: 6px;
-  padding: 5px;
+  padding: 5px 10px;
   position: absolute;
-  z-index: 1;
+  z-index: 1000;
   top: 100%;
   left: 50%;
   font-family: sans-serif;
@@ -314,7 +368,7 @@ a.read-more {
   text-align: center;
   padding: 0;
   position: absolute;
-  z-index: 1;
+  z-index: 1000;
   top: 100%;
   left: 50%;
 }
@@ -345,8 +399,8 @@ ol.TOC ol {
 	list-style-type: upper-alpha;
 	margin-left: 1.75em;
 }
-ol.TOC ol ol { list-style-type: lower-alpha; }
-ol.TOC ol ol ol { list-style-type: numeral; }
+ol.TOC ol ol { list-style-type: decimal; }
+ol.TOC ol ol ol { list-style-type: lower-alpha; }
 
 h2#ref {
     font-size: 1.2em;
